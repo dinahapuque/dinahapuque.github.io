@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diná Moura — Aplicativos</title>
+  <meta name="description" content="Portfólio oficial de aplicativos desenvolvidos por Diná Moura: Era Uma Noite, Igrejar e Preciso Orar." />
+  <style>
+    :root {
+      --bg: #0f1424;
+      --bg-soft: #131a2e;
+      --card: #182036;
+      --card-hover: #1e2842;
+      --text: #e8ecf5;
+      --muted: #a6b0c7;
+      --accent: #f3c677;
+      --accent-soft: rgba(243, 198, 119, 0.14);
+      --border: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(243, 198, 119, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(243, 198, 119, 0.08), transparent 40%),
+        radial-gradient(circle at bottom left, rgba(99, 132, 255, 0.08), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 56px 20px 40px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      margin: 0 auto;
+      max-width: 600px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 24px;
+      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-hover);
+      background: var(--card-hover);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      color: #ffffff;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 2px;
+      font-size: 0.8rem;
+      color: var(--accent);
+    }
+
+    .card p {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 0.96rem;
+      flex-grow: 1;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0f1424;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .contact {
+      margin-top: 48px;
+      padding: 24px;
+      border-radius: 16px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .contact h2 {
+      margin: 0 0 8px;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+
+    .contact p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Desenvolvimento Mobile</span>
+      <h1>Diná Moura · Aplicativos</h1>
+      <p class="subtitle">
+        Aplicativos feitos com carinho para o dia a dia — da hora de dormir em família à vida de oração e comunhão.
+      </p>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div class="card-header">
+          <div class="icon" aria-hidden="true">🌙</div>
+          <div>
+            <h2>Era Uma Noite</h2>
+            <span class="tag">Leitura &amp; Família</span>
+          </div>
+        </div>
+        <p>
+          Histórias infantis selecionadas para pais, mães e cuidadores lerem em voz alta na hora de dormir, com modo noturno confortável, fila de leitura e lembrete diário.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.dinamoura.eraumanoite" target="_blank" rel="noopener noreferrer">
+            Google Play
+          </a>
+          <a class="btn btn-secondary" href="./era-uma-noite/privacidade-app-pt-br.html">
+            Privacidade
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <div class="icon" aria-hidden="true">⛪</div>
+          <div>
+            <h2>Igrejar</h2>
+            <span class="tag">Mapa &amp; Comunidade</span>
+          </div>
+        </div>
+        <p>
+          Encontre igrejas batistas regulares em todo o Brasil em um mapa interativo, com endereços, horários de cultos, rotas, favoritos e devocionais diários — sem precisar de cadastro.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.dinamoura.igrejar" target="_blank" rel="noopener noreferrer">
+            Google Play
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <div class="icon" aria-hidden="true">🙏</div>
+          <div>
+            <h2>Preciso Orar</h2>
+            <span class="tag">Oração &amp; Organização</span>
+          </div>
+        </div>
+        <p>
+          Organize seus pedidos de oração em um só lugar: registre por quem orar, quem pediu, observações e acompanhe cada motivo até ser respondido.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.dinamoura.needtopray" target="_blank" rel="noopener noreferrer">
+            Google Play
+          </a>
+        </div>
+      </article>
+    </main>
+
+    <section class="contact">
+      <h2>Contato e Suporte</h2>
+      <p>
+        Dúvidas, sugestões ou suporte sobre algum aplicativo? Escreva para
+        <a href="mailto:dina.hapuque@gmail.com">dina.hapuque@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Diná Moura · Todos os direitos reservados
+    </footer>
+  </div>
+</body>
+</html>
